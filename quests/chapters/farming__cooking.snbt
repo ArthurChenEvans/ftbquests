@@ -1,0 +1,13 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "farming__cooking"
+	group: "12B098F9C5795C67"
+	icon: {
+		id: "minecraft:iron_hoe"
+	}
+	id: "65A2FBA97B3C6C91"
+	order_index: 2
+	quest_links: [ ]
+	quests: [ ]
+}

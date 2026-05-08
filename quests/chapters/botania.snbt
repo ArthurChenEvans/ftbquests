@@ -1,0 +1,2413 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "botania"
+	group: "72A84576DCE86287"
+	icon: {
+		components: {
+			"botania:elven_unlock": { }
+			"minecraft:rarity": "uncommon"
+		}
+		id: "botania:lexicon"
+	}
+	id: "6F6EBCFFFB0E84E7"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3DD1F10287FE84D1"]
+			id: "73CC4D53D7ED41DF"
+			tasks: [{
+				id: "1014F318DC6664F1"
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(botania:mystical_flowers)item_tag(botania:double_mystical_flowers))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73CC4D53D7ED41DF"]
+			id: "0100C6696393EF92"
+			tasks: [{
+				id: "1CB5B606ED7C9C21"
+				item: { count: 1, id: "botania:flower_bag" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73CC4D53D7ED41DF"]
+			id: "0B0C76D9178C2A79"
+			tasks: [{
+				id: "3C7F70FF841FBE0E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:apothecary_fungal)item(botania:apothecary_mesa)item(botania:apothecary_desert)item(botania:apothecary_swamp)item(botania:apothecary_taiga)item(botania:apothecary_mountain)item(botania:apothecary_plains)item(botania:apothecary_forest)item(botania:apothecary_mossy)item(botania:apothecary_livingrock)item(botania:apothecary_default)item(botania:apothecary_deepslate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0B0C76D9178C2A79"]
+			id: "161897CE3D5C0A48"
+			tasks: [
+				{
+					id: "315FF10A75508CB1"
+					item: { count: 1, id: "botania:pure_daisy" }
+					type: "item"
+				}
+				{
+					id: "3EE9460142E8966F"
+					item: { count: 1, id: "botania:livingrock" }
+					type: "item"
+				}
+				{
+					id: "4376E9C886890A48"
+					item: { count: 1, id: "botania:livingwood_log" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "3DD1F10287FE84D1"
+			tasks: [{
+				id: "3E7533300F47E41B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["161897CE3D5C0A48"]
+			id: "6CF92B2F79A6A557"
+			tasks: [
+				{
+					id: "0BC36A71A7C6103A"
+					item: { count: 1, id: "botania:mana_spreader" }
+					type: "item"
+				}
+				{
+					id: "6C72896791FAA333"
+					item: { count: 1, id: "botania:twig_wand" }
+					type: "item"
+				}
+				{
+					id: "209984078889547A"
+					item: { count: 1, id: "botania:mana_pool" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6CF92B2F79A6A557"]
+			id: "6B468D255D246A47"
+			tasks: [{
+				id: "20F30653FCE988CD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6B468D255D246A47"]
+			id: "75CA5BAA8D325C51"
+			tasks: [{
+				id: "4791B941AE61040A"
+				item: { count: 1, id: "botania:endoflame" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6B468D255D246A47"]
+			id: "42F3367FD3272FA4"
+			tasks: [{
+				id: "6BA27FB438866C18"
+				item: { count: 1, id: "botania:hydroangeas" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2E60AAF186245D74"]
+			dependency_requirement: "one_completed"
+			id: "259DA799B876A4C0"
+			tasks: [
+				{
+					id: "43D2B464A400AA88"
+					item: { count: 1, id: "botania:manasteel_ingot" }
+					type: "item"
+				}
+				{
+					id: "16190A82B2B21677"
+					item: { count: 1, id: "botania:mana_pearl" }
+					type: "item"
+				}
+				{
+					id: "51743B5C92E7C65E"
+					item: { count: 1, id: "botania:mana_diamond" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["56A009B5DF481BCB"]
+			id: "2377FD152B840C26"
+			tasks: [{
+				id: "0A10DFC999CA4B1C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:manasteel_helmet)item(botania:manasteel_chestplate)item(botania:manasteel_leggings)item(botania:manasteel_boots)item(botania:manasteel_pick)item(botania:manasteel_shovel)item(botania:manasteel_axe)item(botania:manasteel_hoe)item(botania:manasteel_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["7D525E0DF379853E"]
+			id: "4772DFAC6BAF1C29"
+			tasks: [{
+				id: "7D0D5A05AF9A1E61"
+				item: { count: 1, id: "botania:mana_ring" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["56A009B5DF481BCB"]
+			id: "07A4888D6C40D753"
+			tasks: [{
+				id: "65378D7A892E620B"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:manaweave_helmet)item(botania:manaweave_chestplate)item(botania:manaweave_leggings)item(botania:manaweave_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["259DA799B876A4C0"]
+			id: "009FABA5E5F2FFC4"
+			tasks: [{
+				id: "6EB9BD4F5CD3FD56"
+				item: { count: 1, id: "botania:runic_altar" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["009FABA5E5F2FFC4"]
+			id: "29B94A7E82B2FAC3"
+			tasks: [{
+				id: "49CDA32132094026"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:rune_water)item(botania:rune_fire)item(botania:rune_earth)item(botania:rune_air))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["29D80BDC9AFED30A"]
+			id: "3C8C5E7E42AA841B"
+			tasks: [
+				{
+					id: "75DB7EA562D87696"
+					item: { count: 1, id: "botania:brewery" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "79F99D073130EC62"
+					item: { count: 1, id: "botania:vial" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["29B94A7E82B2FAC3"]
+			id: "00AD072320AEE51C"
+			tasks: [{
+				id: "7D34FA33E4B5A53E"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["00AD072320AEE51C"]
+			id: "1E9F74759400D04A"
+			tasks: [{
+				id: "59160E1998D0A846"
+				item: { count: 1, id: "botania:travel_belt" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["00AD072320AEE51C"]
+			id: "0022092D514F8C7D"
+			tasks: [{
+				id: "3C794D1488BB9915"
+				item: { count: 1, id: "botania:aura_ring" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["7D525E0DF379853E"]
+			id: "00C19FBE65F055F7"
+			tasks: [{
+				id: "48BA4975538A80EB"
+				item: { count: 1, id: "botania:invisibility_cloak" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["1E9F74759400D04A"]
+			id: "7E292FDBDB335C38"
+			tasks: [{
+				id: "6725785F4EB17BC2"
+				item: { count: 1, id: "botania:speed_up_belt" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["00AD072320AEE51C"]
+			id: "3C577F6C7E496166"
+			tasks: [{
+				id: "7F391F0B58705D5D"
+				item: { count: 1, id: "botania:water_ring" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["00AD072320AEE51C"]
+			id: "0D5CFC8AE01CC6DA"
+			tasks: [{
+				id: "43ADE64B82F238CB"
+				item: { count: 1, id: "botania:dodge_ring" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["7D525E0DF379853E"]
+			id: "5D872F0A925C5F7E"
+			tasks: [{
+				id: "453DC7E27BCB2B6A"
+				item: { count: 1, id: "botania:monocle" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["00AD072320AEE51C"]
+			id: "2AF4AB279B0AF81D"
+			tasks: [{
+				id: "64169697F488E96D"
+				item: { count: 1, id: "botania:swap_ring" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["00AD072320AEE51C"]
+			id: "7AC1DEB0D2D469B6"
+			tasks: [{
+				id: "73846B6C2FCC80C1"
+				item: { count: 1, id: "botania:mining_ring" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["00AD072320AEE51C"]
+			id: "4CBC472864B8CE47"
+			tasks: [{
+				id: "32834B0DDE27CCFE"
+				item: { count: 1, id: "botania:magnet_ring" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["3C8C5E7E42AA841B"]
+			id: "3EF0ADECD501285B"
+			tasks: [{
+				id: "40CFBEA3539502EF"
+				item: { count: 1, id: "botania:blood_pendant" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["00AD072320AEE51C"]
+			id: "031CDF22635FB6F0"
+			tasks: [{
+				id: "211EC38F3968159C"
+				item: { count: 1, id: "botania:knockback_belt" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["7D525E0DF379853E"]
+			id: "6F053E35F9D46A77"
+			tasks: [{
+				id: "64CECE46F5BDA1B7"
+				item: { count: 1, id: "botania:itemfinder" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["00AD072320AEE51C"]
+			id: "52C00A3057489739"
+			tasks: [{
+				id: "62CDAD60E0504D87"
+				item: { count: 1, id: "botania:third_eye" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["00AD072320AEE51C"]
+			id: "007D9E1D179017A7"
+			tasks: [{
+				id: "24D5DCE5917224C4"
+				item: { count: 1, id: "botania:dirt_rod" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["00AD072320AEE51C"]
+			id: "03678C0146F49774"
+			tasks: [{
+				id: "46017C3659F7B8EB"
+				item: { count: 1, id: "botania:cobble_rod" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["00AD072320AEE51C"]
+			id: "1FFD09B820933986"
+			tasks: [{
+				id: "23538C9D50913AD3"
+				item: { count: 1, id: "botania:water_rod" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["00AD072320AEE51C"]
+			id: "3AC7030A281B1D66"
+			tasks: [{
+				id: "0BEB4333BB516B28"
+				item: { count: 1, id: "botania:tornado_rod" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["00AD072320AEE51C"]
+			id: "3ACE77CED2B2C27F"
+			tasks: [{
+				id: "657B4D07AA6F2022"
+				item: { count: 1, id: "botania:smelt_rod" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["00AD072320AEE51C"]
+			id: "340D02FF9B9F793A"
+			tasks: [{
+				id: "1070A4426A5C12C8"
+				item: { count: 1, id: "botania:fire_rod" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["56A009B5DF481BCB"]
+			id: "2FBB75CF30644019"
+			tasks: [{
+				id: "17CAD6D3407B6E97"
+				item: { count: 1, id: "botania:divining_rod" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3C8C5E7E42AA841B"]
+			id: "1711E4A118C64C3F"
+			tasks: [
+				{
+					id: "097F9C351E3A8D65"
+					item: { count: 1, id: "botania:incense_stick" }
+					type: "item"
+				}
+				{
+					id: "767DD513C0B2DBEC"
+					item: { count: 1, id: "botania:incense_plate" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["56A009B5DF481BCB"]
+			id: "285F548F82964D8A"
+			tasks: [{
+				id: "7510B0CE7706B1AE"
+				item: { count: 1, id: "botania:obedience_stick" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["56A009B5DF481BCB"]
+			id: "55879E4D0FD351FB"
+			tasks: [{
+				id: "7555A5922B60B974"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:auto_crafting_halo)item(botania:crafting_halo))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0B64BF26760A33E6"]
+			id: "7D525E0DF379853E"
+			tasks: [{
+				id: "2EAF43CE2C435F62"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["0B64BF26760A33E6"]
+			id: "56A009B5DF481BCB"
+			tasks: [{
+				id: "65FB78CC98D55C83"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["56A009B5DF481BCB"]
+			id: "4FD8504E21CAF5F4"
+			tasks: [{
+				id: "1C55ED1472ED3155"
+				item: { count: 1, id: "botania:livingwood_bow" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["56A009B5DF481BCB"]
+			id: "4E9E81FD179837D5"
+			tasks: [{
+				id: "791EBF9D77A46476"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:horn_grass)item(botania:horn_leaves)item(botania:horn_snow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["56A009B5DF481BCB"]
+			id: "613E77A28C911E4C"
+			tasks: [{
+				id: "63E2716A66C8481D"
+				item: { count: 1, id: "botania:sextant" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["56A009B5DF481BCB"]
+			id: "55305437A25C9C59"
+			tasks: [{
+				id: "3A04A8EB09837987"
+				item: { count: 1, id: "botania:glass_pickaxe" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6B468D255D246A47"]
+			id: "2B7D93536A9DFAB0"
+			tasks: [{
+				id: "341A91B46FF32DA7"
+				item: { count: 1, id: "botania:overgrowth_seed" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["259DA799B876A4C0"]
+			id: "0B64BF26760A33E6"
+			tasks: [{
+				id: "41A7AE07CC7C3893"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"42F3367FD3272FA4"
+				"75CA5BAA8D325C51"
+			]
+			dependency_requirement: "one_completed"
+			id: "2E60AAF186245D74"
+			tasks: [{
+				id: "57A1DA500AB79B52"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2E60AAF186245D74"]
+			id: "7E77B7849193F0B9"
+			tasks: [{
+				id: "7069C8AA823C4152"
+				item: { count: 1, id: "botania:open_crate" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2E60AAF186245D74"]
+			id: "3FC4F6361BD73A9F"
+			tasks: [{
+				id: "3E9A5DF78EA8194E"
+				item: { count: 1, id: "botania:turntable" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2E60AAF186245D74"]
+			id: "4C40E4DF350C3957"
+			tasks: [
+				{
+					id: "05DAA6C6B9883B46"
+					item: { count: 1, id: "botania:fel_pumpkin" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "53AA22F2E72D200F"
+					item: { count: 1, id: "minecraft:iron_bars" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2E60AAF186245D74"]
+			id: "155A1089609306B9"
+			tasks: [{
+				id: "51BC78C236659C65"
+				item: { count: 1, id: "minecraft:dispenser" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["259DA799B876A4C0"]
+			id: "6E71AF4CD775A987"
+			tasks: [{
+				id: "079F62D6B42007F9"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["6E71AF4CD775A987"]
+			id: "48C7FFDD0261923F"
+			tasks: [{
+				id: "12E4A015AEEA1F13"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["6E71AF4CD775A987"]
+			id: "211315862DD8D57B"
+			tasks: [{
+				id: "190B34D7E10FA196"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["48C7FFDD0261923F"]
+			id: "42F1E6C96C886074"
+			tasks: [{
+				id: "41675AD91B2343E4"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["48C7FFDD0261923F"]
+			id: "560D706A516B70A0"
+			tasks: [{
+				id: "5A7D3827F9B744AC"
+				item: { count: 1, id: "botania:bellethorn" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["48C7FFDD0261923F"]
+			id: "0FF6624B6CB8363F"
+			tasks: [{
+				id: "411B6912839CFF19"
+				item: { count: 1, id: "botania:dreadthorn" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["48C7FFDD0261923F"]
+			id: "13B26EC58C626A0E"
+			tasks: [{
+				id: "6A84A34D8B099F9A"
+				item: { count: 1, id: "botania:bergamute" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["48C7FFDD0261923F"]
+			id: "5136458C877BE967"
+			tasks: [{
+				id: "266DDEF20D48882A"
+				item: { count: 1, id: "botania:solegnolia" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["211315862DD8D57B"]
+			id: "6D2AD2CB4211562A"
+			tasks: [{
+				id: "3749BE51F75007DD"
+				item: { count: 1, id: "botania:alchemy_catalyst" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["211315862DD8D57B"]
+			id: "3C089723B71A45BA"
+			tasks: [{
+				id: "7EA296E4F4EAA32B"
+				item: { count: 1, id: "botania:avatar" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["42F1E6C96C886074"]
+			id: "62FBB0CA7A57F030"
+			tasks: [{
+				id: "2C10A5FA4C62DE67"
+				item: { count: 1, id: "botania:forest_eye" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["211315862DD8D57B"]
+			id: "576E85C7FBD90A47"
+			tasks: [
+				{
+					count: 17L
+					id: "246CF2130002E96B"
+					item: { count: 1, id: "minecraft:obsidian" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "2804BB83F7F6912F"
+					item: { count: 1, id: "botania:mana_pylon" }
+					type: "item"
+				}
+				{
+					id: "7E40A15F82A2475D"
+					item: { count: 1, id: "minecraft:lapis_block" }
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "342451D36025E4B0"
+					item: { components: { "ftbfiltersystem:filter": "or(item_tag(botania:mystical_flowers))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["211315862DD8D57B"]
+			id: "178F2BFCA35286D1"
+			tasks: [{
+				count: 2L
+				id: "3870C30F38BBA7FE"
+				item: { count: 1, id: "botania:mana_pylon" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["211315862DD8D57B"]
+			id: "2CC2668D184F19F0"
+			tasks: [{
+				id: "620E0B1C739CBA47"
+				item: { count: 1, id: "botania:mana_fluxfield" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["211315862DD8D57B"]
+			id: "74AA0EA58BD68562"
+			tasks: [{
+				id: "45C044337601AC75"
+				item: { count: 1, id: "botania:mana_distributor" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["211315862DD8D57B"]
+			id: "0553ADE3DC5F4364"
+			tasks: [{
+				id: "60BD2470E35AAF2A"
+				item: { count: 1, id: "botania:mana_void" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["211315862DD8D57B"]
+			id: "0CE8C5F8C3E24016"
+			tasks: [{
+				id: "392EEB5FBBCDDD0C"
+				item: { count: 1, id: "botania:teru_teru_bozu" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["211315862DD8D57B"]
+			id: "54671BD95AB7983A"
+			tasks: [{
+				id: "5B95E864ACCE5F9A"
+				item: { count: 1, id: "botania:abstruse_platform" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["42F1E6C96C886074"]
+			id: "7EC4EF56A6BFBD70"
+			tasks: [{
+				id: "139B189AF802FDD3"
+				item: { count: 1, id: "botania:hourglass" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["48C7FFDD0261923F"]
+			id: "486475A43C27C8EA"
+			tasks: [{
+				id: "4337CD13BB855B2F"
+				item: { count: 1, id: "botania:manastar" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["42F1E6C96C886074"]
+			id: "0B27F4858DEE6A44"
+			tasks: [{
+				id: "5E492FC24A178357"
+				item: { count: 1, id: "botania:redstone_spreader" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["42F1E6C96C886074"]
+			id: "79C2FEE79EF780DD"
+			tasks: [{
+				id: "4AFFBB613AAC0BE4"
+				item: { count: 1, id: "botania:mana_detector" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["211315862DD8D57B"]
+			id: "3784CF8475343557"
+			tasks: [{
+				id: "77DADBCBE9690ECD"
+				item: { count: 1, id: "botania:spark" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["29B94A7E82B2FAC3"]
+			id: "01620F4948C8FE03"
+			tasks: [{
+				id: "55F635380FE9674D"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["29B94A7E82B2FAC3"]
+			id: "2677A346E0029313"
+			tasks: [{
+				id: "6E1E7D53322F08F8"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["29B94A7E82B2FAC3"]
+			id: "29D80BDC9AFED30A"
+			tasks: [{
+				id: "7AE63553F7F8B356"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["29D80BDC9AFED30A"]
+			id: "29798B4906D5CEEC"
+			tasks: [{
+				id: "3283145E37308996"
+				item: { count: 1, id: "botania:bellows" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["01620F4948C8FE03"]
+			id: "3428D142EC609906"
+			tasks: [{
+				id: "2C77072A98B5CF13"
+				item: { count: 1, id: "botania:rosa_arcana" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["01620F4948C8FE03"]
+			id: "722A262FBE9B090D"
+			tasks: [{
+				id: "7483B833BC8D658F"
+				item: { count: 1, id: "botania:thermalily" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["656AD0373951C440"]
+			id: "43FF517861732EEA"
+			tasks: [{
+				id: "0278926605B2028D"
+				item: { count: 1, id: "botania:clayconia" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["0DD1E0CD3D330ADB"]
+			id: "1378CA63758EE40C"
+			tasks: [{
+				id: "33D38D8CBFC0FA17"
+				item: { count: 1, id: "botania:daffomill" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["0DD1E0CD3D330ADB"]
+			id: "6274573D516A533E"
+			tasks: [{
+				id: "7F9A84EC50CF9C61"
+				item: { count: 1, id: "botania:hopperhock" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["2A589447B1C75918"]
+			id: "3D5505DC8D2AEE03"
+			tasks: [{
+				id: "58E0488805F884E8"
+				item: { count: 1, id: "botania:jiyuulia" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["2A589447B1C75918"]
+			id: "1CF956F9BD23BA75"
+			tasks: [{
+				id: "2B890457B27C0843"
+				item: { count: 1, id: "botania:medumone" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["0DD1E0CD3D330ADB"]
+			id: "77AFFA7E60EC7DD3"
+			tasks: [{
+				id: "3BBA9DC701B5ED67"
+				item: { count: 1, id: "botania:rannuncarpus" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["2A589447B1C75918"]
+			id: "3D2653541218E1FF"
+			tasks: [{
+				id: "6F892F7ED6226F7D"
+				item: { count: 1, id: "botania:tangleberrie" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["2677A346E0029313"]
+			id: "0DD1E0CD3D330ADB"
+			tasks: [{
+				id: "5F1F801B941C694B"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["2677A346E0029313"]
+			id: "2A589447B1C75918"
+			tasks: [{
+				id: "2B4C880EE84E6A13"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["2677A346E0029313"]
+			id: "656AD0373951C440"
+			tasks: [{
+				id: "2992C21D2D765211"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["656AD0373951C440"]
+			id: "706259B2FF13A3D3"
+			tasks: [{
+				id: "0CE9CEA758EE886E"
+				item: { count: 1, id: "botania:marimorphosis" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["211315862DD8D57B"]
+			id: "4F0B98D4A6D08379"
+			tasks: [
+				{
+					id: "09FAE4C5E135D52F"
+					item: { count: 1, id: "botania:grass_seeds" }
+					type: "item"
+				}
+				{
+					id: "0A4C2B76B444F13E"
+					item: { components: { "ftbfiltersystem:filter": "or(item_tag(botania:floating_flowers))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["29B94A7E82B2FAC3"]
+			id: "4C875CE70DC7DD12"
+			tasks: [{
+				id: "10CE1A342C162D09"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["4C875CE70DC7DD12"]
+			id: "78AE3C31C8562474"
+			tasks: [{
+				id: "18572C989881D81A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:rune_spring)item(botania:rune_summer)item(botania:rune_autumn)item(botania:rune_winter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["4C875CE70DC7DD12"]
+			id: "0BA14EF57B04E59F"
+			tasks: [{
+				id: "4DC6BEAB7C78DBC8"
+				item: { count: 1, id: "botania:terrasteel_ingot" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["29B94A7E82B2FAC3"]
+			id: "2B5F99CC2E005FCA"
+			tasks: [{
+				id: "0DFA8B7FA4C34AAC"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["0BA14EF57B04E59F"]
+			id: "67573EA8DA96AA83"
+			tasks: [{
+				id: "547614E9AE04B4B6"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["67573EA8DA96AA83"]
+			id: "0DD5BB169CD3C240"
+			tasks: [{
+				id: "7B359CFC9A1C29CB"
+				item: { count: 1, id: "botania:terra_pick" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["67573EA8DA96AA83"]
+			id: "00A9D05C77C6B1A2"
+			tasks: [{
+				id: "60A80E7FD980AF09"
+				item: { count: 1, id: "botania:terra_axe" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["67573EA8DA96AA83"]
+			id: "0BEE0CAE945A4AD1"
+			tasks: [{
+				id: "749BB58876BD7D39"
+				item: { count: 1, id: "botania:terra_sword" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["67573EA8DA96AA83"]
+			id: "05B88E807589FAAE"
+			tasks: [{
+				id: "3F12D55618AF6052"
+				item: { count: 1, id: "botania:mana_mirror" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 23.0d
+		}
+		{
+			dependencies: ["67573EA8DA96AA83"]
+			id: "2A01328852831E25"
+			tasks: [{
+				id: "313A551FB9523C9F"
+				item: { count: 1, id: "botania:thorn_chakram" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["67573EA8DA96AA83"]
+			id: "29D9D9973EFE1D9E"
+			tasks: [{
+				id: "4743E780AD8E8949"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:mana_ring_greater)item(botania:aura_ring_greater))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 23.0d
+		}
+		{
+			dependencies: ["0BA14EF57B04E59F"]
+			id: "1FDB988AA5FD0A16"
+			tasks: [
+				{
+					count: 2L
+					id: "6DB0B13E494F244A"
+					item: { count: 1, id: "botania:natura_pylon" }
+					type: "item"
+				}
+				{
+					id: "1B5DFB0AC885F2AF"
+					item: { count: 1, id: "botania:alfheim_portal" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "05B25ACE0ACE0ED5"
+					item: { count: 1, id: "botania:livingwood_log" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "62E2C14A565A6386"
+					item: { count: 1, id: "botania:glimmering_livingwood_log" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "55282BBC7362D6E1"
+					item: { count: 1, id: "botania:mana_pool" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["1FDB988AA5FD0A16"]
+			id: "5B3174231F080D8D"
+			tasks: [{
+				id: "042376D8C26AE32E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:dreamwood_log)item(botania:dragonstone)item(botania:pixie_dust)item(botania:elementium_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 24.5d
+		}
+		{
+			dependencies: [
+				"78AE3C31C8562474"
+				"0BA14EF57B04E59F"
+			]
+			id: "29C8AFDE88EEDB1A"
+			tasks: [{
+				id: "2BDCA8381C665FAD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["29C8AFDE88EEDB1A"]
+			id: "458433A8BE126CCC"
+			tasks: [{
+				id: "45D830D3A46858B7"
+				item: { count: 1, id: "botania:terraform_rod" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["29C8AFDE88EEDB1A"]
+			id: "29B2F145B3A0A79D"
+			tasks: [{
+				id: "3210BF70DD797359"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:terrasteel_helmet)item(botania:terrasteel_chestplate)item(botania:terrasteel_leggings)item(botania:terrasteel_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["78AE3C31C8562474"]
+			id: "24F45EEE9C68BA9C"
+			tasks: [{
+				id: "49DEEB98E7C6EB4C"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["78AE3C31C8562474"]
+			id: "4BE13A22DE108E75"
+			tasks: [{
+				id: "1480812BC9F4297B"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["78AE3C31C8562474"]
+			id: "65CF3B14B3D5B5AE"
+			tasks: [{
+				id: "11195DCC7E9D1A93"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["7D525E0DF379853E"]
+			id: "4B517116A1788D03"
+			tasks: [{
+				id: "613952194FE03EE0"
+				item: { count: 1, id: "botania:bauble_box" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["7D525E0DF379853E"]
+			id: "1AFAE18429C4F7DA"
+			tasks: [
+				{
+					id: "16E7ACE5EFA3709D"
+					item: { components: { "ftbquests:missing_item": "itemfilters:or" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "642A71BF58D5117E"
+					item: { components: { "ftbquests:missing_item": "itemfilters:or" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["24F45EEE9C68BA9C"]
+			id: "1D4D47F2CD5ED329"
+			tasks: [{
+				id: "06EFDA8C857A565E"
+				item: { count: 1, id: "botania:lava_pendant" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["24F45EEE9C68BA9C"]
+			id: "3432A0396769380D"
+			tasks: [{
+				id: "1121B2EDE3350293"
+				item: { count: 1, id: "botania:cloud_pendant" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["24F45EEE9C68BA9C"]
+			id: "2E7AA87A71EBCA48"
+			tasks: [{
+				id: "643683B49A2392BD"
+				item: { count: 1, id: "botania:ice_pendant" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["24F45EEE9C68BA9C"]
+			id: "2F633BA7C2D7E728"
+			tasks: [{
+				id: "1344B25A071A2454"
+				item: { count: 1, id: "botania:goddess_charm" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["4BE13A22DE108E75"]
+			id: "51153BEAEE92AFCA"
+			tasks: [{
+				id: "073585E6C92C608E"
+				item: { count: 1, id: "botania:gourmaryllis" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4BE13A22DE108E75"]
+			id: "0ADDAF76397F84E4"
+			tasks: [{
+				id: "39CC696D8B2CF794"
+				item: { count: 1, id: "botania:narslimmus" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4BE13A22DE108E75"]
+			id: "4CCB7EAEA6C2A9FD"
+			tasks: [{
+				id: "2944BCE24D5517D8"
+				item: { count: 1, id: "botania:spectrolus" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["65CF3B14B3D5B5AE"]
+			id: "62587024E338624F"
+			tasks: [{
+				id: "1972678BBD253036"
+				item: { count: 1, id: "botania:agricarnation" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["65CF3B14B3D5B5AE"]
+			id: "0F6952515799B4D8"
+			tasks: [{
+				id: "3CD4FE54A235BA1A"
+				item: { count: 1, id: "botania:bubbell" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["65CF3B14B3D5B5AE"]
+			id: "781330618B84BD68"
+			tasks: [{
+				id: "4071E6EA66D08E5B"
+				item: { count: 1, id: "botania:exoflame" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["65CF3B14B3D5B5AE"]
+			id: "6A2B3CC7387A2141"
+			tasks: [{
+				id: "31C7C806843B6A11"
+				item: { count: 1, id: "botania:fallen_kanade" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["65CF3B14B3D5B5AE"]
+			id: "2D78BDE117B88FB2"
+			tasks: [{
+				id: "67DBD41CC98771ED"
+				item: { count: 1, id: "botania:hyacidus" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["65CF3B14B3D5B5AE"]
+			id: "38CC91FA5ABD2905"
+			tasks: [{
+				id: "120C6F5F7270CDAD"
+				item: { count: 1, id: "botania:jaded_amaranthus" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["65CF3B14B3D5B5AE"]
+			id: "0C787E73FD28EF9A"
+			tasks: [{
+				id: "6E8DA24D4A6E0514"
+				item: { count: 1, id: "botania:labellia" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["65CF3B14B3D5B5AE"]
+			id: "3C7041BB77D658AD"
+			tasks: [{
+				id: "099B9449F68E9958"
+				item: { count: 1, id: "botania:tigerseye" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["211315862DD8D57B"]
+			id: "15FD83A1D886C733"
+			tasks: [{
+				id: "78B509DE220F1FFA"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["211315862DD8D57B"]
+			id: "32EA9F0628A69EBF"
+			tasks: [{
+				id: "2C0F2867B34D5A6E"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["78AE3C31C8562474"]
+			id: "7FEBCB35F36212AF"
+			tasks: [{
+				id: "64CDA92711914477"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:rune_lust)item(botania:rune_gluttony)item(botania:rune_greed)item(botania:rune_sloth)item(botania:rune_wrath)item(botania:rune_envy)item(botania:rune_pride))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 24.5d
+		}
+		{
+			dependencies: ["5B3174231F080D8D"]
+			id: "33795B6C380B1AF1"
+			tasks: [{
+				id: "101FA370E2242C62"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 24.5d
+		}
+		{
+			dependencies: ["5B3174231F080D8D"]
+			id: "6FFC2B58E6422F42"
+			tasks: [{
+				id: "03A0E86CA8AAC8BD"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["33795B6C380B1AF1"]
+			id: "7218121A31FC31F0"
+			tasks: [{
+				id: "17DA621F8DA5D74E"
+				item: { count: 1, id: "botania:elven_spreader" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 24.5d
+		}
+		{
+			dependencies: ["33795B6C380B1AF1"]
+			id: "63EC3183F1C80E6A"
+			tasks: [{
+				id: "42138705CF1FD3AD"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:spark_upgrade_dispersive)item(botania:spark_upgrade_dominant)item(botania:spark_upgrade_recessive)item(botania:spark_upgrade_isolated))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 24.5d
+		}
+		{
+			dependencies: ["33795B6C380B1AF1"]
+			id: "519D6A8549CA6750"
+			tasks: [{
+				id: "6966FD4E6C3D8582"
+				item: { count: 1, id: "botania:cocoon" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 24.5d
+		}
+		{
+			dependencies: ["33795B6C380B1AF1"]
+			id: "400C0194B33118ED"
+			tasks: [{
+				id: "60B1F9C407E1C2D4"
+				item: { count: 1, id: "botania:conjuration_catalyst" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 24.5d
+		}
+		{
+			dependencies: ["33795B6C380B1AF1"]
+			id: "3E8EF63837A2BED6"
+			tasks: [{
+				id: "65DFA97CD80C7D0E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:spectral_platform)item(botania:infrangible_platform))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 24.5d
+		}
+		{
+			dependencies: ["6FFC2B58E6422F42"]
+			id: "4DF2B171482D62EE"
+			tasks: [{
+				id: "2CB29F552B23A6D6"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:elementium_helmet)item(botania:elementium_chestplate)item(botania:elementium_leggings)item(botania:elementium_boots)item(botania:elementium_pickaxe)item(botania:elementium_shovel)item(botania:elementium_axe)item(botania:elementium_hoe)item(botania:elementium_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["6FFC2B58E6422F42"]
+			id: "54544B9A9B19197E"
+			tasks: [{
+				id: "2F5BCAEE4BE6778D"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:crystal_bow)item(botania:flare_chakram))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["6FFC2B58E6422F42"]
+			id: "47A625A3DAA65525"
+			tasks: [
+				{
+					id: "043E3EE22D4554FE"
+					item: { count: 1, id: "botania:pixie_ring" }
+					type: "item"
+				}
+				{
+					id: "3A9392EC7384E537"
+					item: { count: 1, id: "botania:reach_ring" }
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["6FFC2B58E6422F42"]
+			id: "44B1AB5C9EB06FE3"
+			tasks: [{
+				id: "1FFDB765D1918679"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:rainbow_rod)item(botania:skydirt_rod)item(botania:gravity_rod))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["6FFC2B58E6422F42"]
+			id: "051CED8C271C3E7A"
+			tasks: [{
+				id: "559A9C6BB8E33C50"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:slime_bottle)item(botania:open_bucket)item(botania:virus_necrodermal)item(botania:virus_nullodermal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["7FEBCB35F36212AF"]
+			id: "154DB47FE8E0A785"
+			tasks: [{
+				id: "38D99FC18D6370DF"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 24.5d
+		}
+		{
+			dependencies: ["7FEBCB35F36212AF"]
+			id: "69A448CC1E2EAAAA"
+			tasks: [{
+				id: "3828482703AF56E6"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["154DB47FE8E0A785"]
+			id: "49ACA0AE2CFAFE1A"
+			tasks: [{
+				id: "116FEEE7E6251A4F"
+				item: { count: 1, id: "botania:entropinnyum" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 24.5d
+		}
+		{
+			dependencies: ["154DB47FE8E0A785"]
+			id: "4EB374E35FEAF398"
+			tasks: [{
+				id: "301C327CC16759CD"
+				item: { count: 1, id: "botania:kekimurus" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 24.5d
+		}
+		{
+			dependencies: ["154DB47FE8E0A785"]
+			id: "627BC09266BC54B4"
+			tasks: [{
+				id: "2E680738A2C19043"
+				item: { count: 1, id: "botania:munchdew" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 24.5d
+		}
+		{
+			dependencies: ["7FEBCB35F36212AF"]
+			id: "795CE6EBCFC8A7AF"
+			tasks: [{
+				id: "5C8B799D254C6BF8"
+				item: { count: 1, id: "botania:rafflowsia" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 24.5d
+		}
+		{
+			dependencies: ["69A448CC1E2EAAAA"]
+			id: "34BAE2003E11A3DC"
+			tasks: [
+				{
+					id: "69776EF51F11D79D"
+					item: { count: 1, id: "botania:orechid" }
+					type: "item"
+				}
+				{
+					id: "2BF86613BE292FCA"
+					item: { count: 1, id: "botania:orechid_ignem" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["69A448CC1E2EAAAA"]
+			id: "0EF045E7FCCBF0BE"
+			tasks: [{
+				id: "782CF3452B96202C"
+				item: { count: 1, id: "botania:pollidisiac" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["69A448CC1E2EAAAA"]
+			id: "31F586B4AFFE38BA"
+			tasks: [{
+				id: "6441F1EC8BF843D2"
+				item: { count: 1, id: "botania:heisei_dream" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["69A448CC1E2EAAAA"]
+			id: "77D9611B775BFD20"
+			tasks: [{
+				id: "54740F551E312E6F"
+				item: { count: 1, id: "botania:loonium" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["69A448CC1E2EAAAA"]
+			id: "10009DDCD610F5C0"
+			tasks: [{
+				id: "71047F87FFCEC541"
+				item: { count: 1, id: "botania:vinculotus" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["69A448CC1E2EAAAA"]
+			id: "73C4B809AAE22A11"
+			tasks: [{
+				id: "2408B8F70E16CC32"
+				item: { count: 1, id: "botania:spectranthemum" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["7FEBCB35F36212AF"]
+			id: "399A62745D1D1702"
+			tasks: [{
+				id: "4092C6FDAE47C1B1"
+				item: { count: 1, id: "botania:exchange_rod" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["5B3174231F080D8D"]
+			id: "09F05C6B5B498581"
+			tasks: [{
+				id: "0B7DD3C5CF740580"
+				item: { count: 1, id: "botania:ender_air_bottle" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["09F05C6B5B498581"]
+			id: "40B83FBE9D9B141F"
+			tasks: [
+				{
+					id: "625423A8F63064D0"
+					item: { count: 1, id: "botania:corporea_spark" }
+					type: "item"
+				}
+				{
+					id: "3BDA7584875CDD57"
+					item: { count: 1, id: "botania:corporea_spark_master" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["40B83FBE9D9B141F"]
+			id: "4923B72116479B46"
+			tasks: [
+				{
+					id: "087546EDD6822863"
+					item: { count: 1, id: "botania:corporea_crystal_cube" }
+					type: "item"
+				}
+				{
+					id: "12F02F5C0E776428"
+					item: { count: 1, id: "botania:corporea_spark" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 27.5d
+		}
+		{
+			dependencies: ["4923B72116479B46"]
+			id: "1AE54C022FCA288F"
+			tasks: [{
+				id: "5CF4B5EB1A65C7A6"
+				item: { count: 1, id: "botania:corporea_index" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 28.5d
+		}
+		{
+			dependencies: ["40B83FBE9D9B141F"]
+			id: "50BF5944E54AE8F3"
+			tasks: [
+				{
+					id: "425FFD5129D270CA"
+					item: { count: 1, id: "botania:corporea_funnel" }
+					type: "item"
+				}
+				{
+					id: "29D6F1A37FCD3AA0"
+					item: { count: 1, id: "botania:corporea_interceptor" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 29.5d
+		}
+		{
+			dependencies: ["09F05C6B5B498581"]
+			id: "60B9712749A6DE53"
+			tasks: [{
+				id: "0EB32E770E686324"
+				item: { count: 1, id: "botania:red_string" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["60B9712749A6DE53"]
+			id: "200493C7D0A5B117"
+			tasks: [{
+				id: "1C970E90E846C78F"
+				item: { count: 1, id: "botania:light_relay" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["200493C7D0A5B117"]
+			id: "22CE232AD03D44A3"
+			tasks: [{
+				id: "01E529E7B92FB857"
+				item: { count: 1, id: "botania:light_launcher" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 27.5d
+		}
+		{
+			dependencies: ["60B9712749A6DE53"]
+			id: "58D3A49F02809ED6"
+			tasks: [{
+				id: "18E25DFDED7DFC6B"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:red_string_container)item(botania:red_string_dispenser)item(botania:red_string_fertilizer)item(botania:red_string_comparator)item(botania:red_string_relay)item(botania:red_string_interceptor))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 27.5d
+		}
+		{
+			dependencies: ["200493C7D0A5B117"]
+			id: "56D9CB3EA781DB63"
+			tasks: [{
+				id: "7FA1393AE79BBB4E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:detector_light_relay)item(botania:fork_light_relay)item(botania:toggle_light_relay))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 28.5d
+		}
+		{
+			dependencies: ["09F05C6B5B498581"]
+			id: "6438A3CA01567242"
+			tasks: [{
+				id: "10A6C999A5B05966"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:star_sword)item(botania:thunder_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["09F05C6B5B498581"]
+			id: "122CC436233F1654"
+			tasks: [{
+				id: "5ACB274E000BA560"
+				item: { count: 1, id: "botania:keep_ivy" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["09F05C6B5B498581"]
+			id: "11B78710D2FF102F"
+			tasks: [{
+				id: "0891662FE0C1ECA9"
+				item: { count: 1, id: "botania:spawner_claw" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 26.5d
+		}
+		{
+			dependencies: [
+				"5B3174231F080D8D"
+				"7FEBCB35F36212AF"
+			]
+			id: "79C712D798F2CCA8"
+			tasks: [{
+				count: 4L
+				id: "7E09A79B6E9A13BA"
+				item: { count: 1, id: "botania:gaia_pylon" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 24.5d
+		}
+		{
+			dependencies: ["79C712D798F2CCA8"]
+			id: "2C0AE80A574E2A9C"
+			tasks: [{
+				id: "0A24766335CC3158"
+				item: { count: 1, id: "botania:life_essence" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["2C0AE80A574E2A9C"]
+			id: "0E66F7FB0A0FAB33"
+			tasks: [{
+				id: "41D6382F4B737D3A"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["2C0AE80A574E2A9C"]
+			id: "0980D4E7ACBFE268"
+			tasks: [{
+				id: "394F864625F7077D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["2C0AE80A574E2A9C"]
+			id: "1B98B0B5C6671438"
+			tasks: [{
+				id: "0DE055941023E95D"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["0E66F7FB0A0FAB33"]
+			id: "2486146F6D29E779"
+			tasks: [{
+				id: "220FE3248DE48112"
+				item: { count: 1, id: "botania:spawner_mover" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["0E66F7FB0A0FAB33"]
+			id: "621C2244C846C37D"
+			tasks: [{
+				id: "059FCD8435D30AC7"
+				item: { count: 1, id: "botania:mana_bomb" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 27.5d
+		}
+		{
+			dependencies: ["0980D4E7ACBFE268"]
+			id: "4D852477E054D538"
+			tasks: [{
+				id: "09092EDB355B5B9E"
+				item: { count: 1, id: "botania:shulk_me_not" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 27.5d
+		}
+		{
+			dependencies: ["0980D4E7ACBFE268"]
+			id: "71ECF1401FF6F8D1"
+			tasks: [{
+				id: "483AA168A6FD7C84"
+				item: { count: 1, id: "botania:dandelifeon" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 28.5d
+		}
+		{
+			dependencies: ["1B98B0B5C6671438"]
+			id: "1EC9778D5F4B60EE"
+			tasks: [{
+				id: "148201751AA3E751"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:super_travel_belt)item(botania:super_cloud_pendant)item(botania:super_lava_pendant))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["1B98B0B5C6671438"]
+			id: "7589FD60BA89DFFC"
+			tasks: [{
+				id: "498F38E1ED64CE00"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:holy_cloak)item(botania:unholy_cloak)item(botania:balance_cloak))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 27.5d
+		}
+		{
+			dependencies: ["1B98B0B5C6671438"]
+			id: "7DC398206EEDF308"
+			tasks: [{
+				id: "2436F00C12A0868B"
+				item: { count: 1, id: "botania:diva_charm" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 28.5d
+		}
+		{
+			dependencies: ["1B98B0B5C6671438"]
+			id: "0269D7DB435D7039"
+			tasks: [{
+				id: "0766D424F9DBB456"
+				item: { count: 1, id: "botania:missile_rod" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["1B98B0B5C6671438"]
+			id: "16237CD54A3747DF"
+			tasks: [{
+				id: "72892FB384A007D8"
+				item: { count: 1, id: "botania:black_hole_talisman" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["1B98B0B5C6671438"]
+			id: "794A8F24930BBA49"
+			tasks: [{
+				id: "19AC23E11AEB4949"
+				item: { count: 1, id: "botania:laputa_shard" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 27.5d
+		}
+		{
+			dependencies: ["1B98B0B5C6671438"]
+			id: "10DCAD84C80E89BF"
+			tasks: [{
+				id: "4D2E694CF1597C7D"
+				item: { count: 1, id: "botania:flight_tiara" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 28.5d
+		}
+		{
+			dependencies: ["2C0AE80A574E2A9C"]
+			id: "47C407A7601702B8"
+			tasks: [{
+				id: "2DD3222BDD66CE4A"
+				item: { count: 1, id: "botania:gaia_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["47C407A7601702B8"]
+			id: "1D37D39174F9689B"
+			tasks: [{
+				id: "23F57504595592F9"
+				item: { count: 1, id: "botania:dice" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 33.0d
+		}
+		{
+			dependencies: ["1D37D39174F9689B"]
+			id: "2A90618151108DF8"
+			tasks: [{
+				id: "11B6FF84E0808E87"
+				item: { count: 1, id: "botania:odin_ring" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 34.0d
+		}
+		{
+			dependencies: ["1D37D39174F9689B"]
+			id: "2591D717EA6AAA13"
+			tasks: [{
+				id: "402523951531647B"
+				item: { count: 1, id: "botania:thor_ring" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 33.0d
+		}
+		{
+			dependencies: ["1D37D39174F9689B"]
+			id: "41877EB40105796B"
+			tasks: [{
+				id: "0E2163C957FF444D"
+				item: { count: 1, id: "botania:loki_ring" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["1D37D39174F9689B"]
+			id: "1881181B06FA57C3"
+			tasks: [{
+				id: "35A57205AEEA1234"
+				item: { count: 1, id: "botania:flugel_eye" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 34.0d
+		}
+		{
+			dependencies: ["1D37D39174F9689B"]
+			id: "5CCC7EA0DAA9C9B8"
+			tasks: [{
+				id: "1EFCEF24D9405017"
+				item: { count: 1, id: "botania:king_key" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 33.0d
+		}
+		{
+			dependencies: ["1D37D39174F9689B"]
+			id: "770F91026A0ED914"
+			tasks: [{
+				id: "5472178F36EA5550"
+				item: { count: 1, id: "botania:infinite_fruit" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["211315862DD8D57B"]
+			id: "6A796C096065C676"
+			tasks: [{
+				id: "4FDDDBA38F79F733"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:tiny_planet_block)item(botania:tiny_planet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["2B5F99CC2E005FCA"]
+			id: "08CAA1B430CDA201"
+			tasks: [{
+				id: "5CAE081855657927"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:lens_speed)item(botania:lens_power)item(botania:lens_time)item(botania:lens_efficiency))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["2B5F99CC2E005FCA"]
+			id: "782C1FC3772B3071"
+			tasks: [{
+				id: "5D3F5944B751819B"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:lens_mine)item(botania:lens_phantom)item(botania:lens_magnet)item(botania:lens_messenger)item(botania:lens_fire)item(botania:lens_light)item(botania:lens_piston))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["2B5F99CC2E005FCA"]
+			id: "5DEC9E1994975AF1"
+			tasks: [{
+				id: "0C0C6376A882DFA1"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:lens_weight)item(botania:lens_influence))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["29D80BDC9AFED30A"]
+			id: "35A5ACA16FCDBB02"
+			tasks: [{
+				id: "2D6BE14FF6042301"
+				item: { count: 1, id: "botania:mana_gun" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["78AE3C31C8562474"]
+			id: "3FADF484B86E215A"
+			tasks: [{
+				id: "64DB60324EBB0527"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:lens_gravity)item(botania:lens_bounce))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["5B3174231F080D8D"]
+			id: "022206C617968D86"
+			tasks: [{
+				id: "2F3A63D3B11D23D2"
+				item: { components: { "ftbfiltersystem:filter": "or(item(botania:lens_paint)item(botania:lens_firework)item(botania:lens_flare))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 24.5d
+		}
+		{
+			dependencies: ["5B3174231F080D8D"]
+			id: "13B28C0CCC0A9888"
+			tasks: [{
+				id: "52ABF746EC519DFE"
+				item: { count: 1, id: "botania:prism" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 24.5d
+		}
+		{
+			dependencies: ["7FEBCB35F36212AF"]
+			id: "79A561E8C9FD1611"
+			tasks: [
+				{
+					id: "22AA139A6F9007D8"
+					item: { count: 1, id: "botania:lens_explosive" }
+					type: "item"
+				}
+				{
+					id: "0D082120B64D26D8"
+					item: { count: 1, id: "botania:lens_damage" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 26.5d
+		}
+	]
+}

@@ -1,0 +1,919 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ars_nouveau"
+	group: "72A84576DCE86287"
+	icon: {
+		id: "ars_nouveau:source_gem"
+	}
+	id: "5578D9D56FCF740F"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4AD651132E4634E8"
+			tasks: [{
+				id: "096704B6EBBE4410"
+				item: { count: 1, id: "ars_nouveau:worn_notebook" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4AD651132E4634E8"]
+			id: "7B1251873C400B42"
+			tasks: [
+				{
+					id: "0AB537696AE6C752"
+					item: { count: 1, id: "ars_nouveau:sourceberry_bush" }
+					type: "item"
+				}
+				{
+					id: "78E86914839ACB6A"
+					item: { components: { "ftbfiltersystem:filter": "or(item(ars_nouveau:blue_archwood_sapling)item(ars_nouveau:red_archwood_sapling)item(ars_nouveau:purple_archwood_sapling)item(ars_nouveau:green_archwood_sapling))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4AD651132E4634E8"]
+			id: "7B0DDC02A75A59B3"
+			tasks: [{
+				id: "223C36AE5C5005FE"
+				item: { count: 1, id: "ars_nouveau:novice_spell_book" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B0DDC02A75A59B3"]
+			id: "639CF72C6E71CA73"
+			tasks: [{
+				id: "6FE422F1000FFCD2"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["639CF72C6E71CA73"]
+			id: "2563ADD40B5A00A7"
+			tasks: [{
+				id: "50ED6CA5ABD135A5"
+				item: { count: 1, id: "ars_nouveau:scribes_table" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2563ADD40B5A00A7"]
+			id: "1A345BE34AD844DA"
+			tasks: [{
+				id: "78D11E68A49298F4"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A345BE34AD844DA"]
+			id: "64C143A2A62536A5"
+			tasks: [{
+				id: "4F8EF15201DE150E"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4AD651132E4634E8"]
+			id: "50385E700D65C250"
+			tasks: [
+				{
+					id: "0C00FC16401485E1"
+					item: { count: 1, id: "ars_nouveau:imbuement_chamber" }
+					type: "item"
+				}
+				{
+					id: "5025CDA524D0B8A4"
+					item: { count: 1, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50385E700D65C250"]
+			id: "07E30ADB2DE0454E"
+			tasks: [
+				{
+					id: "479495A101055E80"
+					item: { count: 1, id: "ars_nouveau:enchanting_apparatus" }
+					type: "item"
+				}
+				{
+					id: "194E3961F2FAD8B2"
+					item: { count: 1, id: "ars_nouveau:arcane_core" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4EC932C3E6EB48AF"
+					item: { count: 1, id: "ars_nouveau:arcane_pedestal" }
+					type: "item"
+				}
+				{
+					id: "039ED53B2272C8BB"
+					item: { count: 1, id: "ars_nouveau:dominion_wand" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["763B0C0131C50B57"]
+			id: "7FDFDF044E6B690C"
+			tasks: [{
+				id: "2991518A43DD77DA"
+				item: { count: 1, id: "ars_nouveau:alteration_table" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7B0DDC02A75A59B3"]
+			id: "3244E9C2A1EA96C2"
+			tasks: [{
+				id: "19647D67853B8D20"
+				item: { count: 1, id: "ars_nouveau:apprentice_spell_book" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["53AEB87F14DEF966"]
+			id: "0F1D05389C3A0B2E"
+			tasks: [{
+				id: "4B0CF3152F639EBA"
+				item: { count: 1, id: "ars_nouveau:starbuncle_charm" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4918E38B83F66F3D"]
+			id: "53AEB87F14DEF966"
+			tasks: [{
+				id: "5D9A2239C5AD6AB7"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["0F1D05389C3A0B2E"]
+			id: "4865C147B3D26D7F"
+			tasks: [{
+				id: "6779CF250D1C974E"
+				item: { count: 1, id: "ars_nouveau:orange_sbed" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["53AEB87F14DEF966"]
+			id: "6CECF5457ED06C78"
+			tasks: [{
+				id: "56D5A66AE81DE09E"
+				item: { count: 1, id: "ars_nouveau:wixie_charm" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["6CECF5457ED06C78"]
+			id: "091D375EC910AD18"
+			tasks: [{
+				id: "683ACE0CCA68A803"
+				item: { count: 1, id: "ars_nouveau:wixie_cauldron" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["091D375EC910AD18"]
+			id: "573A36087415C19F"
+			tasks: [{
+				id: "568A702CE2D9E77B"
+				item: { count: 1, id: "ars_nouveau:potion_jar" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["573A36087415C19F"]
+			id: "017570CA276EBFFF"
+			tasks: [{
+				id: "401E1272A70CD74D"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["23ACC3E3BFE52B08"]
+			id: "594F2454672EF5CD"
+			tasks: [{
+				id: "6E90DAF12B13C84F"
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(ars_nouveau:magic_armor))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["23ACC3E3BFE52B08"]
+			id: "763B0C0131C50B57"
+			tasks: [{
+				id: "77C7FBCA63EE093C"
+				item: { count: 1, id: "ars_nouveau:blank_thread" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["594F2454672EF5CD"]
+			id: "1D9D9898F25AE3A3"
+			tasks: [{
+				id: "04C476C1287F691E"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1FCBB8BD5E6F5CD7"]
+			id: "7177320B0B36BECE"
+			tasks: [{
+				id: "7BA19A5CEF3C83B0"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ars_nouveau:amulet_of_mana_boost)item(ars_nouveau:amulet_of_mana_regen)item(ars_nouveau:ring_of_lesser_discount)item(ars_nouveau:ring_of_greater_discount))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["50385E700D65C250"]
+			id: "58AAA9D7BD7428BC"
+			tasks: [{
+				id: "11B3E41928B0FC04"
+				item: { count: 1, id: "ars_nouveau:ritual_brazier" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["58AAA9D7BD7428BC"]
+			id: "1274E92C8B2C942F"
+			tasks: [{
+				id: "315F28B5B01B6FA0"
+				item: { count: 1, id: "ars_nouveau:ritual_flight" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["58AAA9D7BD7428BC"]
+			id: "2262BE818A0CB227"
+			tasks: [{
+				id: "281F5F561B59CD16"
+				item: { count: 1, id: "ars_nouveau:ritual_awakening" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["53AEB87F14DEF966"]
+			id: "07976B212581875F"
+			tasks: [
+				{
+					id: "2AF2D1D61DE40110"
+					item: { count: 1, id: "ars_nouveau:bookwyrm_charm" }
+					type: "item"
+				}
+				{
+					id: "401F5BC6D6C0D47E"
+					item: { count: 1, id: "ars_nouveau:storage_lectern" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["58AAA9D7BD7428BC"]
+			id: "4918E38B83F66F3D"
+			tasks: [{
+				id: "2CECB9550C763DBC"
+				item: { count: 1, id: "ars_nouveau:ritual_binding" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3244E9C2A1EA96C2"]
+			id: "3A7399439C758A58"
+			tasks: [{
+				id: "24BD418377974394"
+				item: { count: 1, id: "ars_nouveau:wilden_tribute" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3A7399439C758A58"]
+			id: "165539DF2C049429"
+			tasks: [{
+				id: "015263E5DFB37174"
+				item: { count: 1, id: "ars_nouveau:archmage_spell_book" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["53AEB87F14DEF966"]
+			id: "38E1800F13816501"
+			tasks: [{
+				id: "757B97E6730A5C22"
+				item: { count: 1, id: "ars_nouveau:drygmy_charm" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["53AEB87F14DEF966"]
+			id: "5D6F24F642678063"
+			tasks: [{
+				id: "3C1D1E9CEDBF4FAF"
+				item: { count: 1, id: "ars_nouveau:amethyst_golem_charm" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["53AEB87F14DEF966"]
+			id: "3BFB77E3EA591A17"
+			tasks: [{
+				id: "645706C01E70EDBD"
+				item: { count: 1, id: "ars_nouveau:whirlisprig_charm" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1FCBB8BD5E6F5CD7"]
+			id: "76171783038E4C33"
+			tasks: [
+				{
+					id: "1BB7098A87D16273"
+					item: { count: 1, id: "ars_nouveau:void_jar" }
+					type: "item"
+				}
+				{
+					id: "5B03423C3E803FA9"
+					item: { count: 1, id: "ars_nouveau:jar_of_light" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1FCBB8BD5E6F5CD7"]
+			id: "04582D25C9297587"
+			tasks: [
+				{
+					id: "6686DDBA974A837F"
+					item: { count: 1, id: "ars_nouveau:jump_ring" }
+					type: "item"
+				}
+				{
+					id: "6250AE1501674098"
+					item: { count: 1, id: "ars_nouveau:belt_of_levitation" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1FCBB8BD5E6F5CD7"]
+			id: "3686D19DE8641E3E"
+			tasks: [
+				{
+					id: "7BE7F5996DF48D13"
+					item: { count: 1, id: "ars_nouveau:belt_of_unstable_gifts" }
+					type: "item"
+				}
+				{
+					id: "783746A1C958ADC6"
+					item: { count: 1, id: "ars_nouveau:alchemists_crown" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["07E30ADB2DE0454E"]
+			id: "5B8597B9023B0944"
+			tasks: [{
+				id: "0797EEC16DEED0CF"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5B8597B9023B0944"]
+			id: "77A178F64AC05413"
+			tasks: [
+				{
+					id: "2341625658340BC3"
+					item: { count: 1, id: "ars_nouveau:enchanters_sword" }
+					type: "item"
+				}
+				{
+					id: "26A18DF706EFFAED"
+					item: { count: 1, id: "ars_nouveau:enchanters_shield" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5B8597B9023B0944"]
+			id: "3735C0411F304158"
+			tasks: [
+				{
+					id: "52DBA2B050CF355C"
+					item: { count: 1, id: "ars_nouveau:enchanters_mirror" }
+					type: "item"
+				}
+				{
+					id: "38D075CBE916A2DF"
+					item: { count: 1, id: "ars_nouveau:enchanters_eye" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5B8597B9023B0944"]
+			id: "5764A53A6FA23A26"
+			tasks: [
+				{
+					id: "4941E02DFC0E6D21"
+					item: { count: 1, id: "ars_nouveau:spell_crossbow" }
+					type: "item"
+				}
+				{
+					id: "29D5EECFEA7DED2A"
+					item: { count: 1, id: "ars_nouveau:spell_bow" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5B8597B9023B0944"]
+			id: "1B3541622BE7ECC6"
+			tasks: [
+				{
+					id: "460DF6D6A1889087"
+					item: { components: { "ftbfiltersystem:filter": "or(item(ars_nouveau:potion_flask)item(ars_nouveau:potion_flask_amplify)item(ars_nouveau:potion_flask_extend_time))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "23D885BDFBA56CCF"
+					item: { components: { "ftbfiltersystem:filter": "or(item(ars_nouveau:splash_flask_cannon)item(ars_nouveau:lingering_flask_cannon))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5B8597B9023B0944"]
+			id: "64FC0EE2A998DE1C"
+			tasks: [{
+				id: "59BDA18EAEBE37DB"
+				item: { count: 1, id: "ars_nouveau:wand" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["07E30ADB2DE0454E"]
+			id: "1FCBB8BD5E6F5CD7"
+			tasks: [{
+				id: "326D062E5C4CD7C4"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5B8597B9023B0944"]
+			id: "23ACC3E3BFE52B08"
+			tasks: [
+				{
+					id: "38891E3B08F8D690"
+					item: { count: 1, id: "ars_nouveau:magebloom_crop" }
+					type: "item"
+				}
+				{
+					id: "710A4F236820D919"
+					item: { count: 1, id: "ars_nouveau:magebloom_fiber" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["07E30ADB2DE0454E"]
+			id: "490DB79683E67AF7"
+			tasks: [{
+				id: "7B48556DDEF8FF82"
+				item: { count: 1, id: "ars_nouveau:relay" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["490DB79683E67AF7"]
+			id: "7010D8B91B368979"
+			tasks: [{
+				id: "7ADEC275F64D70AA"
+				item: { count: 1, id: "ars_nouveau:relay_collector" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["490DB79683E67AF7"]
+			id: "0F020219B97EAD6B"
+			tasks: [{
+				id: "02EEAAD5CC7860E4"
+				item: { count: 1, id: "ars_nouveau:relay_deposit" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["490DB79683E67AF7"]
+			id: "7DB4704032E1E725"
+			tasks: [{
+				id: "68CD4F5CAEE805D0"
+				item: { count: 1, id: "ars_nouveau:relay_splitter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["490DB79683E67AF7"]
+			id: "58A162F8E4C1B73B"
+			tasks: [{
+				id: "662556B1F98CAC7C"
+				item: { count: 1, id: "ars_nouveau:relay_warp" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["490DB79683E67AF7"]
+			id: "0415213C75647F3D"
+			tasks: [{
+				id: "7B0B249F7651DB6A"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0415213C75647F3D"]
+			id: "276B68B802B33C47"
+			tasks: [{
+				id: "0B21856957C580EE"
+				item: { count: 1, id: "ars_nouveau:agronomic_sourcelink" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0415213C75647F3D"]
+			id: "200D338385B6C5F1"
+			tasks: [{
+				id: "095E9BE7B7460959"
+				item: { count: 1, id: "ars_nouveau:mycelial_sourcelink" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0415213C75647F3D"]
+			id: "2696568781A8D561"
+			tasks: [{
+				id: "294BEE1524C1E706"
+				item: { count: 1, id: "ars_nouveau:volcanic_sourcelink" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0415213C75647F3D"]
+			id: "7D3DC551762F2540"
+			tasks: [{
+				id: "0C13BCC12128F4AB"
+				item: { count: 1, id: "ars_nouveau:alchemical_sourcelink" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0F1D05389C3A0B2E"]
+			id: "311ED9B2ACA96F7F"
+			tasks: [
+				{
+					id: "2676FEB76AE27AFA"
+					item: { count: 1, id: "ars_nouveau:wixie_hat" }
+					type: "item"
+				}
+				{
+					id: "3B400D3DED77A126"
+					item: { count: 1, id: "ars_nouveau:starbuncle_shades" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["1FCBB8BD5E6F5CD7"]
+			id: "46B9912BAE62FC9B"
+			tasks: [
+				{
+					id: "70A1743F7ED6317B"
+					item: { count: 1, id: "ars_nouveau:shapers_focus" }
+					type: "item"
+				}
+				{
+					id: "1CE470052670A248"
+					item: { count: 1, id: "ars_nouveau:summon_focus" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["50385E700D65C250"]
+			id: "1439EF7051F1310E"
+			tasks: [{
+				id: "4BD5AD28DC3E6155"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1439EF7051F1310E"]
+			id: "747857DE2B261141"
+			tasks: [{
+				id: "7F97EEE34B4055B4"
+				item: { count: 1, id: "ars_nouveau:dowsing_rod" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1439EF7051F1310E"]
+			id: "473CB3E0B2585033"
+			tasks: [{
+				id: "34FE3D9590DA5734"
+				item: { count: 1, id: "ars_nouveau:annotated_codex" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1439EF7051F1310E"]
+			id: "7DA05AC34675A8D9"
+			tasks: [{
+				id: "10FD1EE07DB39AC6"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ars_nouveau:warp_scroll)item(ars_nouveau:stable_warp_scroll))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["50385E700D65C250"]
+			id: "027391949A247652"
+			tasks: [{
+				id: "020DD6C7C69D5DD4"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["027391949A247652"]
+			id: "1C0CEB7F940791F1"
+			tasks: [{
+				id: "494FE0073AF28B00"
+				item: { count: 1, id: "ars_nouveau:runic_chalk" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["027391949A247652"]
+			id: "5BA698A317B41DEA"
+			tasks: [{
+				id: "2DABBD3DF0B1C94E"
+				item: { count: 1, id: "ars_nouveau:basic_spell_turret" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5BA698A317B41DEA"]
+			id: "232945BE0EBE454B"
+			tasks: [{
+				id: "255CC877B4A7ECFF"
+				item: { count: 1, id: "ars_nouveau:spell_turret" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5BA698A317B41DEA"]
+			id: "6EC8B3B9294F9320"
+			tasks: [{
+				id: "6A3AD6354A019285"
+				item: { count: 1, id: "ars_nouveau:timer_spell_turret" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["027391949A247652"]
+			id: "2C94D672B8FA4EC6"
+			tasks: [{
+				id: "7F58A2F0B08B0B51"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2C94D672B8FA4EC6"]
+			id: "45C57C8FEAE49892"
+			tasks: [
+				{
+					id: "2CCFFFE9509AAD85"
+					item: { count: 1, id: "ars_nouveau:spell_prism" }
+					type: "item"
+				}
+				{
+					id: "0DAB4E63E476DDA1"
+					item: { count: 1, id: "ars_nouveau:void_prism" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F58A2F0B08B0B51"]
+			id: "36DDBE0A8C248319"
+			tasks: [{
+				id: "08F56F17A3C90AD9"
+				item: { count: 1, id: "ars_nouveau:spell_sensor" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1439EF7051F1310E"]
+			id: "757DD51E76747932"
+			tasks: [{
+				id: "1704E7C4A77783AD"
+				item: { count: 1, id: "ars_nouveau:redstone_relay" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0F1D05389C3A0B2E"]
+			id: "044D6A97FE4519B6"
+			tasks: [{
+				id: "2CF1376D14FEA967"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["044D6A97FE4519B6"]
+			id: "3AB945AF3ABAAFC6"
+			tasks: [{
+				id: "73CF0B8775F95D64"
+				item: { count: 1, id: "ars_nouveau:mimic_scroll" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["044D6A97FE4519B6"]
+			id: "16CF1305755D9738"
+			tasks: [{
+				id: "5EAC077290A5DF42"
+				item: { count: 1, id: "ars_nouveau:deny_scroll" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["044D6A97FE4519B6"]
+			id: "27F8631217CD89DD"
+			tasks: [{
+				id: "0D9BE702A9A508D5"
+				item: { count: 1, id: "ars_nouveau:allow_scroll" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0415213C75647F3D"]
+			id: "25159B332DEE373F"
+			tasks: [{
+				id: "1B343367CE9DA9AE"
+				item: { count: 1, id: "ars_nouveau:vitalic_sourcelink" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+	]
+}
